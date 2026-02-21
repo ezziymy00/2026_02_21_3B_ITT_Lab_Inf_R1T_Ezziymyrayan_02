@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.29)
+project(2026_02_21_3B_ITT_Lab_Inf_R1T_Ezziymyrayan_02)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(2026_02_21_3B_ITT_Lab_Inf_R1T_Ezziymyrayan_02 main.cpp)
